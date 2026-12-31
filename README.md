@@ -24,3 +24,7 @@ Use **Adicionar conteúdo** para cadastrar um nome, link, categoria e tipo. Iten
 ## Limites atuais e evolução
 
 O aplicativo é estático e não usa serviço pago, backend, conta ou servidor. Listas M3U/M3U8 e dados EPG não são importados nesta versão. A estrutura separa os dados pessoais por categoria e deixa espaço para uma futura integração de importação de listas e programação, sem incorporar fontes não autorizadas.
+
+## Publicação
+
+O site público fica em [rhayzadesign.github.io/minha-tv](https://rhayzadesign.github.io/minha-tv/). A publicação do GitHub Pages usa a raiz (`/`) da branch configurada no repositório.
